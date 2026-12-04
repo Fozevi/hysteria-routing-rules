@@ -1,14 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T13:09:18.143464+00:00",
-  "sources": [
-    "v2fly/domain-list-community",
-    "v2fly/geoip"
-  ],
   "files": {
+    "blocked.json": {
+      "sha256": "98cf25a174a58b566ce5d5e194880ff49534c853f4e35219b0942d9de33e2aa7",
+      "size": 113
+    },
+    "force-vpn.json": {
+      "sha256": "54c4b9ab88cf0c84cea0e21694fe435145d55b5503552ebedf55708e36fce2be",
+      "size": 113
+    },
+    "manual-direct.json": {
+      "sha256": "98cf25a174a58b566ce5d5e194880ff49534c853f4e35219b0942d9de33e2aa7",
+      "size": 113
+    },
     "ru-domains.json": {
-      "sha256": "3a6c74e6ea0ab6c47659217d1c88b30103985f7208346f49d7eaaf8b1b7e86b2",
-      "size": 29952
+      "sha256": "37a9a6950e7bf4bbd419862fcc218a021341cd2f6f1587dfcd322dd31d629dc8",
+      "size": 29964
     },
     "ru-ip.json": {
       "sha256": "905b0c6449c6cb2be3eb99d6e44aa86b42d19b832d6229a7cd2326b55e1cad74",
