@@ -2,8 +2,8 @@
   "version": 1,
   "rules": [
     {
-      "domain_suffix": [
-        "google.com"
+      "domain": [
+        "unused-routing-rule.invalid"
       ]
     }
   ]
