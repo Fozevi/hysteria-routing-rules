@@ -10,12 +10,12 @@
       "size": 113
     },
     "manual-direct.json": {
-      "sha256": "9eb09cbad3dd3d5e53ad723a4510eabec210b99f3c49857a493182fa510741f9",
-      "size": 29944
+      "sha256": "1aee2d596efecd278f3da1b5c6365f24acc600bcdd847ba440e267c992eb39cb",
+      "size": 30045
     },
     "ru-domains.json": {
-      "sha256": "37a9a6950e7bf4bbd419862fcc218a021341cd2f6f1587dfcd322dd31d629dc8",
-      "size": 29964
+      "sha256": "719eb2faa44133359977f65f3d5551dcce0e47693a50a909f90133a8645f8afe",
+      "size": 30065
     },
     "ru-ip.json": {
       "sha256": "0fae1c1e37df1c0584499d268d75176a130f4667222f0a4fa961c5abcd986e20",
